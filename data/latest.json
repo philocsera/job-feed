@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-29T00:04:22+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30T00:04:11+09:00",
   "items": [
     {
-      "category": "job",
-      "title": "소프트웨어 엔지니어(Backend)",
-      "org": "주식회사 사각",
-      "url": "https://www.rallit.com/positions/3727",
-      "posted_date": "2026-11-28",
-      "deadline": null,
+      "category": "competition",
+      "title": "YAPP × 구름 2026 얍커톤",
+      "org": "YAPP · 구름(goorm)",
+      "url": "https://linkareer.com/activity/367661",
+      "posted_date": "2026-11-29",
+      "deadline": "2026-12-05",
       "tags": [
-        "경력/신입",
-        "Django",
-        "FastAPI",
-        "PostgreSQL",
-        "MongoDB"
+        "해커톤",
+        "AI",
+        "바이브코딩",
+        "웹서비스",
+        "대학생"
       ],
-      "summary": "경력/신입 · 마포 — 2022년 4월 창업해 탑티어 투자사 투자를 유치한 스타트업. 디지털 헬스케어 서비스와 금융·교육 분야 초개인화 AI 에이전트 솔루션을 제공한다."
+      "summary": "12/19(토) 성수에서 열리는 원데이 AI 해커톤으로, 개인 지원 후 4인 랜덤 팀이 하루 만에 웹 서비스를 기획·개발·배포한다(70명 선발, 참가비 무료·보증금 3만 원). 심사위원은 제로초·향로이고, 상위 5팀에 YAPP 30기 서류 면제와 에어팟 등 상품을 준다."
     }
   ]
 }
