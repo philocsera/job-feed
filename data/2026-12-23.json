@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-24T09:17:36+09:00",
+  "items": [
+    {
+      "category": "job",
+      "title": "풀스택 개발자 (AI 개발자)",
+      "org": "풀리",
+      "url": "https://www.rallit.com/positions/9926",
+      "posted_date": "2026-12-23",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 서울 — 주식회사 풀리는 AI 사주·타로 서비스와 AI 캐릭터챗을 운영하는 AI 서비스 기업으로, 런칭 3개월 만에 1억 매출을 달성했다."
+    },
+    {
+      "category": "job",
+      "title": "AI 에이전트 백엔드 개발자",
+      "org": "골든플래닛",
+      "url": "https://www.rallit.com/positions/10304",
+      "posted_date": "2026-12-23",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · GANGNAM"
+    },
+    {
+      "category": "job",
+      "title": "Voice Agent Backend Engineer",
+      "org": "플릭",
+      "url": "https://www.rallit.com/positions/4171",
+      "posted_date": "2026-12-23",
+      "deadline": null,
+      "tags": [
+        "경력/신입",
+        "Python",
+        "webrtc",
+        "Prometheus",
+        "loki"
+      ],
+      "summary": "경력/신입 · 강남 — vox.ai 는 음성으로 비즈니스가 일하는 방식을 다시 쓰는 회사입니다. 콜센터의 인바운드 응대, 아웃바운드 세일즈, 고객 만족 조사처럼 사람과 사람이 전화로 만나야 했던 모든 순간을 진짜 사람처럼 대화하는 음성 AI 에이전트로 풀어내고 있습니다."
+    },
+    {
+      "category": "contest",
+      "title": "코딩 연합 동아리 ERROR 6기 추가 모집",
+      "org": "ERROR",
+      "url": "https://linkareer.com/activity/373272",
+      "posted_date": "2026-12-23",
+      "deadline": "2027-01-15",
+      "tags": [
+        "연합 동아리",
+        "Spring",
+        "알고리즘",
+        "Python",
+        "대학생"
+      ],
+      "summary": "2027년 1~2월 서울 근교에서 격주 대면 스터디로 진행하며, 코딩 입문·웹 개발(HTML/CSS/JS·React·Spring)·알고리즘(백준·코테 대비)·데이터 분석·AI·프로젝트반 중 관심 분야를 고른다. 대학생·휴학생·졸업생 대상, 회비 없음(스터디룸비 1/N), 구글폼 지원 후 비대면 면접으로 선발한다."
+    }
+  ]
+}

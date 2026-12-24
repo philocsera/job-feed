@@ -1,83 +1,62 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-12-01T00:04:04+09:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-24T09:17:36+09:00",
   "items": [
     {
       "category": "job",
-      "title": "백엔드 개발자 (Backend Engineer)",
-      "org": "(주)메이아이",
-      "url": "https://www.rallit.com/positions/4484",
-      "posted_date": "2026-11-30",
-      "deadline": "2026-12-31",
+      "title": "풀스택 개발자 (AI 개발자)",
+      "org": "풀리",
+      "url": "https://www.rallit.com/positions/9926",
+      "posted_date": "2026-12-23",
+      "deadline": null,
       "tags": [
-        "신입/경력/시니어",
-        "Python"
+        "신입/경력/시니어"
       ],
-      "summary": "신입/경력/시니어 · 강남 — (주)메이아이 백엔드 엔지니어(Python) 포지션. 지원은 메이아이 공식 채용 페이지(그리팅)에서 진행."
+      "summary": "신입/경력/시니어 · 서울 — 주식회사 풀리는 AI 사주·타로 서비스와 AI 캐릭터챗을 운영하는 AI 서비스 기업으로, 런칭 3개월 만에 1억 매출을 달성했다."
     },
     {
       "category": "job",
-      "title": "주니어 백엔드 개발자 Node.js (신입~3년)",
-      "org": "프로그라운드",
-      "url": "https://www.wanted.co.kr/wd/400714",
-      "posted_date": "2026-11-30",
+      "title": "AI 에이전트 백엔드 개발자",
+      "org": "골든플래닛",
+      "url": "https://www.rallit.com/positions/10304",
+      "posted_date": "2026-12-23",
       "deadline": null,
       "tags": [
-        "신입",
-        "Git",
-        "GitHub",
-        "React",
-        "JavaScript"
+        "신입/경력/시니어"
       ],
-      "summary": "0-3년 · 서울 영등포구(위워크 여의도역점) — 누적 58억 원 투자를 유치한 슈퍼워크 운영사로, 원스토어 기본 탑재와 일본 등 해외 확장에 맞춰 주니어 Node.js 백엔드 개발자를 채용한다."
+      "summary": "신입/경력/시니어 · GANGNAM"
     },
     {
-      "category": "competition",
-      "title": "NEXT GEUMSAN 중부대학교 AI 해커톤 (짓다 해커톤)",
-      "org": "중부대학교 도농복합경제지원센터 · 팀모노리스",
-      "url": "https://linkareer.com/activity/367844",
-      "posted_date": "2026-11-30",
-      "deadline": "2026-12-13",
+      "category": "job",
+      "title": "Voice Agent Backend Engineer",
+      "org": "플릭",
+      "url": "https://www.rallit.com/positions/4171",
+      "posted_date": "2026-12-23",
+      "deadline": null,
       "tags": [
-        "해커톤",
-        "AI",
-        "바이브코딩",
-        "웹서비스",
-        "대학생"
+        "경력/신입",
+        "Python",
+        "webrtc",
+        "Prometheus",
+        "loki"
       ],
-      "summary": "12/15~16 KT 대전인재개발원에서 1박 2일 동안 금산 지역 현안(약초 브랜드 등)을 주제로 AI와 함께 웹 서비스 시제품을 만드는 해커톤이다(10팀·40명, 참가비 무료, 12/14 온라인 사전교육). 중부대 재학생 우선·금산 거주민 2순위로 선발하며 총상금 80만 원, 상위 3팀은 고도화 멘토링을 받는다."
+      "summary": "경력/신입 · 강남 — vox.ai 는 음성으로 비즈니스가 일하는 방식을 다시 쓰는 회사입니다. 콜센터의 인바운드 응대, 아웃바운드 세일즈, 고객 만족 조사처럼 사람과 사람이 전화로 만나야 했던 모든 순간을 진짜 사람처럼 대화하는 음성 AI 에이전트로 풀어내고 있습니다."
     },
     {
       "category": "contest",
-      "title": "서비스 개발 동아리 이지로딩(easy-loading) 7기 모집",
-      "org": "이지로딩(easy-loading)",
-      "url": "https://linkareer.com/activity/367772",
-      "posted_date": "2026-11-30",
-      "deadline": "2026-12-15",
-      "tags": [
-        "개발 동아리",
-        "백엔드",
-        "REST API",
-        "협업 프로젝트",
-        "대학생"
-      ],
-      "summary": "서울권 대학생 서비스 개발 동아리로, 3주 트랙 수업(백엔드: REST API·DB CRUD·Swagger 명세) 뒤 3주 팀 프로젝트로 서비스를 완성해 데모데이에서 발표한다. 기획·프론트엔드·백엔드·디자인 4개 트랙을 모집하며 협업 경험이 없는 입문자도 지원할 수 있다."
-    },
-    {
-      "category": "contest",
-      "title": "투빅스(TOBIG's) 27기 신입 모집 — AI·데이터 분석 연합 동아리",
-      "org": "투빅스(TOBIG's)",
-      "url": "https://linkareer.com/activity/367789",
-      "posted_date": "2026-11-30",
-      "deadline": "2026-12-27",
+      "title": "코딩 연합 동아리 ERROR 6기 추가 모집",
+      "org": "ERROR",
+      "url": "https://linkareer.com/activity/373272",
+      "posted_date": "2026-12-23",
+      "deadline": "2027-01-15",
       "tags": [
         "연합 동아리",
-        "AI",
-        "데이터",
+        "Spring",
+        "알고리즘",
         "Python",
         "대학생"
       ],
-      "summary": "격주 토요일 DATA/AI 트랙 정규 세션과 DE·DA·AI 심화 세션(논문 스터디·공모전·데이터톤)을 번갈아 운영하고 기수마다 컨퍼런스 프로젝트를 진행한다(활동 2027.1~2028.1, 서울). 1년간 성실히 참여할 수 있는 대학(원)생 대상이며 회비는 학기당 5만 원이다."
+      "summary": "2027년 1~2월 서울 근교에서 격주 대면 스터디로 진행하며, 코딩 입문·웹 개발(HTML/CSS/JS·React·Spring)·알고리즘(백준·코테 대비)·데이터 분석·AI·프로젝트반 중 관심 분야를 고른다. 대학생·휴학생·졸업생 대상, 회비 없음(스터디룸비 1/N), 구글폼 지원 후 비대면 면접으로 선발한다."
     }
   ]
 }
