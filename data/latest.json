@@ -1,133 +1,18 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-25T00:06:41+09:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-26T00:03:16+09:00",
   "items": [
     {
       "category": "job",
-      "title": "웹 개발자 채용 (신입)",
-      "org": "아이엔마케팅",
-      "url": "https://jumpit.saramin.co.kr/position/55707850",
-      "posted_date": "2026-12-01",
-      "deadline": "2026-12-30",
-      "tags": [
-        "신입",
-        "CSS 3",
-        "Firebase",
-        "Google Analytics",
-        "HTML5"
-      ],
-      "summary": "신입 · 경기 파주시 헤이리마을길48-57 — Google Ads, SEO·AEO(GEO) 전문성을 핵심으로 AI 기술과 데이터 분석을 결합해 고객사의 성과를 직접 책임지는 광고 기업."
-    },
-    {
-      "category": "job",
-      "title": "백엔드 개발자 신입 채용",
-      "org": "코닉오토메이션",
-      "url": "https://jumpit.saramin.co.kr/position/55867928",
-      "posted_date": "2026-12-17",
-      "deadline": "2027-01-15",
-      "tags": [
-        "신입",
-        "Flask",
-        "Go",
-        "gRPC",
-        "InfluxDB"
-      ],
-      "summary": "신입 · 경기 화성시 동탄구 동탄산단9길23-12, 8층 — 1994년 코닉시스템으로 설립된 반도체·2차 전지 등 성장산업용 제어SW & 스마트팩토리 솔루션 전문 기업."
-    },
-    {
-      "category": "job",
-      "title": "[카드] Backend Engineer (백엔드 개발자)",
-      "org": "고위드",
-      "url": "https://www.rallit.com/positions/8534",
-      "posted_date": "2026-12-24",
+      "title": "Product Engineer (Backend)",
+      "org": "브이투브이",
+      "url": "https://www.rallit.com/positions/15228",
+      "posted_date": "2026-12-25",
       "deadline": null,
       "tags": [
         "신입/경력"
       ],
-      "summary": "신입/경력 · 강남 — 고위드는 혁신성장기업에 실시간 데이터 기반 금융과 프로세스를 공급하는 B2B 핀테크 기업으로, 2020년 국내 첫 스타트업 전용 법인카드를 출시했다."
-    },
-    {
-      "category": "job",
-      "title": "백엔드 개발자",
-      "org": "코닉오토메이션",
-      "url": "https://www.rallit.com/positions/14391",
-      "posted_date": "2026-12-24",
-      "deadline": null,
-      "tags": [
-        "신입/경력"
-      ],
-      "summary": "신입/경력 · 경기 — 1994년 코닉시스템으로 설립된 반도체·2차 전지 등 성장산업용 제어SW & 스마트팩토리 솔루션 전문 기업."
-    },
-    {
-      "category": "job",
-      "title": "Back-end 개발자",
-      "org": "이그나이트",
-      "url": "https://www.rallit.com/positions/10614",
-      "posted_date": "2026-12-24",
-      "deadline": null,
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 판교/분당 — 이그나이트 백엔드 개발팀은 독창적 아이디어로 새 방안을 제시하는 창의성, 복잡한 문제를 끝까지 해결하는 끈기 등을 갖춘 팀문화를 지향한다."
-    },
-    {
-      "category": "job",
-      "title": "Backend Engineer, Applied Agents (Seoul)",
-      "org": "피닉스랩 서울지점",
-      "url": "https://www.rallit.com/positions/8310",
-      "posted_date": "2026-12-24",
-      "deadline": null,
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 강남 — 서울 정규직(Full-time, Onsite). 케이론(Cheiron)은 신약 개발을 위한 AI 네이티브 운영체제를 만들고 있다."
-    },
-    {
-      "category": "competition",
-      "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
-      "org": "성균관대학교 앵커사업단",
-      "url": "https://linkareer.com/activity/373390",
-      "posted_date": "2026-12-24",
-      "deadline": "2027-01-10",
-      "tags": [
-        "메이커톤",
-        "피지컬 AI",
-        "하드웨어",
-        "대학생",
-        "팀 참가"
-      ],
-      "summary": "기성 제품에 AI를 접목해 피지컬 AI 프로덕트(하드웨어 결과물 필수)를 만드는 메이커톤으로, 성균관대(인사캠)·동국대·서울과기대·숙명여대·홍익대 재학생 4인 팀만 참가 가능(총 40명). 본행사 1/28~29, 대상 200만원·재료비·전문가 멘토링 제공."
-    },
-    {
-      "category": "contest",
-      "title": "스위프 웹 17기 — PM·디자이너·개발자 6주 팀 웹 프로젝트",
-      "org": "(주)스위그",
-      "url": "https://www.campuspick.com/education/view?id=37485",
-      "posted_date": "2026-12-24",
-      "deadline": "2027-01-10",
-      "tags": [
-        "팀 프로젝트",
-        "백엔드",
-        "웹 서비스",
-        "AI 협업",
-        "포트폴리오"
-      ],
-      "summary": "PM·UI/UX 디자이너·웹 프론트엔드·백엔드 개발자가 6주간 한 팀으로 AI를 활용해 웹 서비스를 출시하고 2주간 실사용자 피드백으로 개선한다(1/18~3/13 데모데이). 백엔드는 직접 배포·운영 경험 중심, 참가비 99,000원."
-    },
-    {
-      "category": "contest",
-      "title": "대학생 연합 코딩동아리 CODE:ON 신입 부원 모집",
-      "org": "CODEON",
-      "url": "https://linkareer.com/activity/373331",
-      "posted_date": "2026-12-24",
-      "deadline": "2026-12-31",
-      "tags": [
-        "연합 동아리",
-        "Python",
-        "대학생",
-        "멘토링"
-      ],
-      "summary": "서울권 대학생(휴학생·졸업유예 포함) 코딩 동아리로 Python 기초→엑셀 자동화·크롤링·AI 활용→개인 결과물(포트폴리오 웹사이트·AI 요약봇 등) 순으로 조별 활동한다. 경험자는 멘토로 지원 가능, 회비 3,000원."
+      "summary": "신입/경력 · 그 외 — 도시물류 전문택배 To-Day 운영사로, 알리익스프레스·네이버·올리브영 등 1,000여 개 업체의 수도권 도시물류를 수행하며 휴맥스·우미건설·유진그룹·스마일게이트인베스트먼트 등에서 300억 이상 누적 투자를 확보했다."
     }
   ]
 }
