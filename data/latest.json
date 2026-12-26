@@ -1,18 +1,50 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-26T00:03:16+09:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-27T00:03:16+09:00",
   "items": [
     {
       "category": "job",
-      "title": "Product Engineer (Backend)",
-      "org": "브이투브이",
-      "url": "https://www.rallit.com/positions/15228",
-      "posted_date": "2026-12-25",
+      "title": "AI Builder(AI 빌더) [신입]",
+      "org": "톤28",
+      "url": "https://jumpit.saramin.co.kr/position/55816088",
+      "posted_date": "2026-12-13",
+      "deadline": "2027-01-11",
+      "tags": [
+        "신입",
+        "Figma",
+        "Git",
+        "GitHub",
+        "Python"
+      ],
+      "summary": "신입 · 경기 성남시 분당구 황새울로360번길42, 12층 — 톤28은 지금, 더 빠르고 대담하게 성장하고 있습니다. 글로벌 시장에서 ‘행동하는 아름다움’을 함께 만들어갈 Crew를 찾습니다. 트렌드를 따라가는 사람이 아닌, 만들어가는 사람. 톤28이 찾는 Crew입니다. 톤28 미션 :"
+    },
+    {
+      "category": "job",
+      "title": "장사365 AI ERP) 같은 사명을 이루어 나갈 풀스택 개발자님을 찾습니다.",
+      "org": "유브라더스",
+      "url": "https://www.rallit.com/positions/15002",
+      "posted_date": "2026-12-26",
       "deadline": null,
       "tags": [
-        "신입/경력"
+        "신입/경력/시니어/TOP",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js"
       ],
-      "summary": "신입/경력 · 그 외 — 도시물류 전문택배 To-Day 운영사로, 알리익스프레스·네이버·올리브영 등 1,000여 개 업체의 수도권 도시물류를 수행하며 휴맥스·우미건설·유진그룹·스마일게이트인베스트먼트 등에서 300억 이상 누적 투자를 확보했다."
+      "summary": "신입/경력/시니어/TOP · 서울 — 같은 사명을 이루어 나갈 풀스택 개발자님을 찾습니다. 당신은 세상을 바꾸는 일을 꿈꿔본 적이 있나요? 어린 시절 품었던 커다란 꿈이 어느 순간 현실이라는 벽에 부딪혀 작아지지는 않았나요? 우리는 여전히 세상을 바꿀 수 있다고 믿습니다. 그리고 그"
+    },
+    {
+      "category": "job",
+      "title": "FullStack 개발자 전문연구요원 [병역특례]",
+      "org": "반프",
+      "url": "https://www.rallit.com/positions/10305",
+      "posted_date": "2026-12-26",
+      "deadline": null,
+      "tags": [
+        "BEGINNER/신입"
+      ],
+      "summary": "BEGINNER/신입 · 강남 — “실시간 지능형 타이어 스마트 프로파일” BANF는 `Build A New Future`의 약자로 모두에게 보다 안전한 주행과 도로를 제공하기 위해 노력하는 타이어 센서 개발 기업입니다. iSensor 시스템은 거리 적응형 전력 기술을 활용하여"
     }
   ]
 }
