@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-28T00:06:54+09:00",
+  "items": [
+    {
+      "category": "job",
+      "title": "Backend Engineer",
+      "org": "룩인사이트",
+      "url": "https://www.rallit.com/positions/8889",
+      "posted_date": "2026-12-16",
+      "deadline": "2027-02-28",
+      "tags": [
+        "신입/경력"
+      ],
+      "summary": "신입/경력 · 강남 — 룩인사이트를 소개해요 룩인사이트는 의약품 도매상과 약국의 거래를 중개하는 B2B 전자상거래 플랫폼 「약올려」를 만들고 있어요. 월초 대량 주문을 이끌어 도매상의 현금 흐름을 개선하고, 약국에는 차등 마일리지를 제공해요. 재고·채권·매입자금 부담이"
+    },
+    {
+      "category": "job",
+      "title": "[신차연구소 카랩] AI 활용 풀스택 개발자",
+      "org": "준컴퍼니",
+      "url": "https://www.rallit.com/positions/14708",
+      "posted_date": "2026-12-27",
+      "deadline": null,
+      "tags": [
+        "신입/경력"
+      ],
+      "summary": "신입/경력 · 그 외 — 신차 한 대를 사는 과정은 아직도 복잡합니다. 견적은 딜러마다 다르고, 할부·리스·보험·출고 패키지까지 고객이 하나하나 따로 알아봐야 합니다. 신차연구소 카랩은 이 과정을 한곳에 모은 온라인 신차 구매 플랫폼입니다. 고객은 전국 제휴 카매니저(딜러)"
+    },
+    {
+      "category": "job",
+      "title": "[위프(WHIF)] Tech - Backend Engineer",
+      "org": "벙커키즈",
+      "url": "https://www.rallit.com/positions/10427",
+      "posted_date": "2026-12-27",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 강남 — 캐릭터가 유저의 말에 진짜 반응하는 것처럼 느끼게 만드는 서버를 설계하는 백엔드 엔지니어를 찾습니다. 우리가 찾는 건 특정 기술의 전문가가 아니라 문제해결사입니다. 백엔드가 가장 자신 있는 무기라면 그걸로 시작하되, 문제를 해결하기 위해 프론트엔드를"
+    },
+    {
+      "category": "job",
+      "title": "의료 AI 영상 분석 플랫폼 풀스택 개발자",
+      "org": "코넥티브",
+      "url": "https://www.rallit.com/positions/15049",
+      "posted_date": "2026-12-27",
+      "deadline": null,
+      "tags": [
+        "신입/경력"
+      ],
+      "summary": "신입/경력 · 강남 — 코넥티브는 의료 영상을 분석하는 웹 기반 AI 플랫폼을 개발합니다. 이 포지션은 React 프론트엔드부터 백엔드 API와 데이터 모델, 서비스 배포까지 맡습니다. AI 엔지니어와 협업해 분석 모델을 제품에 연동하고, 실제 사용 환경에서 발생하는"
+    },
+    {
+      "category": "job",
+      "title": "Backend Engineer - Integration",
+      "org": "에이비일팔공(AB180)",
+      "url": "https://www.rallit.com/positions/9506",
+      "posted_date": "2026-12-27",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 강남 — \"모호한 감을 명료한 확신으로, AI 에이전트로 마케팅의 새로운 기준을 세웁니다.” AB180은 AI와 데이터를 기반으로 기업의 성장을 가속화하는 가장 빠르고 명료한 직선(180°)을 제시합니다. 우리는 개인의 탁월함이 팀의 유기적인 협업과 만날 때"
+    },
+    {
+      "category": "job",
+      "title": "Founding Full-Stack AI Engineer",
+      "org": "풀리",
+      "url": "https://www.rallit.com/positions/9905",
+      "posted_date": "2026-12-27",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 서울 — AI 사주·타로 서비스를 운영하며, AI 캐릭터챗 등 새로운 B2C AI 콘텐츠 서비스로 사업을 확장하고 있는 기술 중심 스타트업입니다. 기존 사주·타로 서비스는 런칭 3개월 만에 매출 1억 원을 달성하며 시장성을 검증했습니다. 이제 검증된 사업"
+    },
+    {
+      "category": "contest",
+      "title": "데이터 분석 공모전 연합동아리 Discovery 신규 부원 모집",
+      "org": "Discovery",
+      "url": "https://linkareer.com/activity/373727",
+      "posted_date": "2026-12-27",
+      "deadline": "2027-03-28",
+      "tags": [
+        "데이터분석",
+        "Python",
+        "연합동아리",
+        "공모전",
+        "대학생"
+      ],
+      "summary": "Kaggle 등 데이터 분석 공모전 참가를 목표로 하는 대학생 연합동아리로, 신규 부원 15명을 모집합니다. Python·R·Tableau 워크숍, 공모전 팀 프로젝트, 산학 협력 프로젝트를 진행합니다."
+    }
+  ]
+}
