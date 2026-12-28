@@ -1,94 +1,86 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-28T00:06:54+09:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29T00:06:54+09:00",
   "items": [
     {
-      "category": "job",
-      "title": "Backend Engineer",
-      "org": "룩인사이트",
-      "url": "https://www.rallit.com/positions/8889",
-      "posted_date": "2026-12-16",
-      "deadline": "2027-02-28",
+      "category": "competition",
+      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+      "org": "스마트플레이",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=113113",
+      "posted_date": "2026-12-28",
+      "deadline": "2026-12-31",
       "tags": [
-        "신입/경력"
+        "게임개발",
+        "로블록스",
+        "게임잼",
+        "대학생",
+        "온라인"
       ],
-      "summary": "신입/경력 · 강남 — 룩인사이트를 소개해요 룩인사이트는 의약품 도매상과 약국의 거래를 중개하는 B2B 전자상거래 플랫폼 「약올려」를 만들고 있어요. 월초 대량 주문을 이끌어 도매상의 현금 흐름을 개선하고, 약국에는 차등 마일리지를 제공해요. 재고·채권·매입자금 부담이"
+      "summary": "겨울방학 동안 로블록스에서 플레이할 수 있는 새 게임(장르 자유)을 만드는 온라인 게임잼입니다. 만 14세 이상이면 개인 또는 최대 4인 팀으로 무료 참가할 수 있고, 최종 제출은 1/16이며, 최대 3팀이 퍼블리싱 계약을 협의합니다(계약 시 MG 200만~500만 원)."
     },
     {
-      "category": "job",
-      "title": "[신차연구소 카랩] AI 활용 풀스택 개발자",
-      "org": "준컴퍼니",
-      "url": "https://www.rallit.com/positions/14708",
-      "posted_date": "2026-12-27",
-      "deadline": null,
+      "category": "competition",
+      "title": "Grok Build Hackathon Daejeon",
+      "org": "Eric Kim · AI프렌즈",
+      "url": "https://luma.com/gfe51ypu",
+      "posted_date": "2026-12-28",
+      "deadline": "2027-01-12",
       "tags": [
-        "신입/경력"
+        "해커톤",
+        "AI",
+        "Grok",
+        "대전",
+        "무료"
       ],
-      "summary": "신입/경력 · 그 외 — 신차 한 대를 사는 과정은 아직도 복잡합니다. 견적은 딜러마다 다르고, 할부·리스·보험·출고 패키지까지 고객이 하나하나 따로 알아봐야 합니다. 신차연구소 카랩은 이 과정을 한곳에 모은 온라인 신차 구매 플랫폼입니다. 고객은 전국 제휴 카매니저(딜러)"
+      "summary": "1/22(금)~23(토)에 국립중앙과학관에서 약 100명이 1박 2일 동안 Grok Build로 기업·연구소·생활 과제를 푸는 무료 해커톤입니다. 만 19세 이상이면 누구나 신청할 수 있으며, 신청서를 보고 선발한 결과를 1/14까지 메일로 알려 줍니다."
     },
     {
-      "category": "job",
-      "title": "[위프(WHIF)] Tech - Backend Engineer",
-      "org": "벙커키즈",
-      "url": "https://www.rallit.com/positions/10427",
-      "posted_date": "2026-12-27",
-      "deadline": null,
+      "category": "competition",
+      "title": "[네이버 커넥트재단 X 서울대학교] AI Impacthon: 최애 가게 AI 전환 프로젝트",
+      "org": "네이버 커넥트재단 · 서울대학교",
+      "url": "https://linkareer.com/activity/374029",
+      "posted_date": "2026-12-28",
+      "deadline": "2027-01-18",
       "tags": [
-        "신입/경력/시니어"
+        "AI",
+        "해커톤",
+        "대학생",
+        "소상공인",
+        "네이버"
       ],
-      "summary": "신입/경력/시니어 · 강남 — 캐릭터가 유저의 말에 진짜 반응하는 것처럼 느끼게 만드는 서버를 설계하는 백엔드 엔지니어를 찾습니다. 우리가 찾는 건 특정 기술의 전문가가 아니라 문제해결사입니다. 백엔드가 가장 자신 있는 무기라면 그걸로 시작하되, 문제를 해결하기 위해 프론트엔드를"
-    },
-    {
-      "category": "job",
-      "title": "의료 AI 영상 분석 플랫폼 풀스택 개발자",
-      "org": "코넥티브",
-      "url": "https://www.rallit.com/positions/15049",
-      "posted_date": "2026-12-27",
-      "deadline": null,
-      "tags": [
-        "신입/경력"
-      ],
-      "summary": "신입/경력 · 강남 — 코넥티브는 의료 영상을 분석하는 웹 기반 AI 플랫폼을 개발합니다. 이 포지션은 React 프론트엔드부터 백엔드 API와 데이터 모델, 서비스 배포까지 맡습니다. AI 엔지니어와 협업해 분석 모델을 제품에 연동하고, 실제 사용 환경에서 발생하는"
-    },
-    {
-      "category": "job",
-      "title": "Backend Engineer - Integration",
-      "org": "에이비일팔공(AB180)",
-      "url": "https://www.rallit.com/positions/9506",
-      "posted_date": "2026-12-27",
-      "deadline": null,
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 강남 — \"모호한 감을 명료한 확신으로, AI 에이전트로 마케팅의 새로운 기준을 세웁니다.” AB180은 AI와 데이터를 기반으로 기업의 성장을 가속화하는 가장 빠르고 명료한 직선(180°)을 제시합니다. 우리는 개인의 탁월함이 팀의 유기적인 협업과 만날 때"
-    },
-    {
-      "category": "job",
-      "title": "Founding Full-Stack AI Engineer",
-      "org": "풀리",
-      "url": "https://www.rallit.com/positions/9905",
-      "posted_date": "2026-12-27",
-      "deadline": null,
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 서울 — AI 사주·타로 서비스를 운영하며, AI 캐릭터챗 등 새로운 B2C AI 콘텐츠 서비스로 사업을 확장하고 있는 기술 중심 스타트업입니다. 기존 사주·타로 서비스는 런칭 3개월 만에 매출 1억 원을 달성하며 시장성을 검증했습니다. 이제 검증된 사업"
+      "summary": "소상공인이 겪는 불편을 찾아 팀네이버 AX 전문가의 멘토링을 받으며 AI 솔루션을 기획하고 구현하는 캠프형 프로젝트입니다. 비수도권 대학 재학생 40명을 개인 단위로 선발하고, 교육비 무료에 교통비·숙박·AI 서비스 이용료(최대 15만 원)를 지원합니다. 캠프는 2/2 온라인, 2/4~5 오프라인으로 진행합니다."
     },
     {
       "category": "contest",
-      "title": "데이터 분석 공모전 연합동아리 Discovery 신규 부원 모집",
-      "org": "Discovery",
-      "url": "https://linkareer.com/activity/373727",
-      "posted_date": "2026-12-27",
-      "deadline": "2027-03-28",
+      "title": "[VIBIT] 비전공자도 함께하는 바이브코딩 연합동아리",
+      "org": "바이빗(VIBIT)",
+      "url": "https://linkareer.com/activity/373932",
+      "posted_date": "2026-12-28",
+      "deadline": null,
+      "tags": [
+        "바이브코딩",
+        "AI",
+        "연합동아리",
+        "해커톤",
+        "대학생"
+      ],
+      "summary": "AI로 웹·앱·서비스를 만드는 대학생 연합동아리로, 프로젝트반(공모전·해커톤 팀 도전)·포트폴리오반·취미반으로 나눠 활동합니다. 서울에서 활동하며 전공이나 코딩 경험과 관계없이 상시 모집합니다."
+    },
+    {
+      "category": "contest",
+      "title": "RAM(램) AI 활용 데이터 분석·공모전 스터디 동아리 부원 모집",
+      "org": "RAM(램)",
+      "url": "https://linkareer.com/activity/373987",
+      "posted_date": "2026-12-28",
+      "deadline": null,
       "tags": [
         "데이터분석",
         "Python",
-        "연합동아리",
+        "AI",
         "공모전",
-        "대학생"
+        "스터디"
       ],
-      "summary": "Kaggle 등 데이터 분석 공모전 참가를 목표로 하는 대학생 연합동아리로, 신규 부원 15명을 모집합니다. Python·R·Tableau 워크숍, 공모전 팀 프로젝트, 산학 협력 프로젝트를 진행합니다."
+      "summary": "ChatGPT·Gemini·Cursor를 활용해 Python·Pandas 데이터 분석을 익히고, 6주 과정 끝에 팀별 공모전·해커톤 프로젝트를 진행하는 비영리 스터디입니다. 서울에서 격주로 오프라인 세션을 열고 상시 모집하며, 회비 없이 대관료만 실비로 나눕니다."
     }
   ]
 }

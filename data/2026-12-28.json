@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29T00:06:54+09:00",
+  "items": [
+    {
+      "category": "competition",
+      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+      "org": "스마트플레이",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=113113",
+      "posted_date": "2026-12-28",
+      "deadline": "2026-12-31",
+      "tags": [
+        "게임개발",
+        "로블록스",
+        "게임잼",
+        "대학생",
+        "온라인"
+      ],
+      "summary": "겨울방학 동안 로블록스에서 플레이할 수 있는 새 게임(장르 자유)을 만드는 온라인 게임잼입니다. 만 14세 이상이면 개인 또는 최대 4인 팀으로 무료 참가할 수 있고, 최종 제출은 1/16이며, 최대 3팀이 퍼블리싱 계약을 협의합니다(계약 시 MG 200만~500만 원)."
+    },
+    {
+      "category": "competition",
+      "title": "Grok Build Hackathon Daejeon",
+      "org": "Eric Kim · AI프렌즈",
+      "url": "https://luma.com/gfe51ypu",
+      "posted_date": "2026-12-28",
+      "deadline": "2027-01-12",
+      "tags": [
+        "해커톤",
+        "AI",
+        "Grok",
+        "대전",
+        "무료"
+      ],
+      "summary": "1/22(금)~23(토)에 국립중앙과학관에서 약 100명이 1박 2일 동안 Grok Build로 기업·연구소·생활 과제를 푸는 무료 해커톤입니다. 만 19세 이상이면 누구나 신청할 수 있으며, 신청서를 보고 선발한 결과를 1/14까지 메일로 알려 줍니다."
+    },
+    {
+      "category": "competition",
+      "title": "[네이버 커넥트재단 X 서울대학교] AI Impacthon: 최애 가게 AI 전환 프로젝트",
+      "org": "네이버 커넥트재단 · 서울대학교",
+      "url": "https://linkareer.com/activity/374029",
+      "posted_date": "2026-12-28",
+      "deadline": "2027-01-18",
+      "tags": [
+        "AI",
+        "해커톤",
+        "대학생",
+        "소상공인",
+        "네이버"
+      ],
+      "summary": "소상공인이 겪는 불편을 찾아 팀네이버 AX 전문가의 멘토링을 받으며 AI 솔루션을 기획하고 구현하는 캠프형 프로젝트입니다. 비수도권 대학 재학생 40명을 개인 단위로 선발하고, 교육비 무료에 교통비·숙박·AI 서비스 이용료(최대 15만 원)를 지원합니다. 캠프는 2/2 온라인, 2/4~5 오프라인으로 진행합니다."
+    },
+    {
+      "category": "contest",
+      "title": "[VIBIT] 비전공자도 함께하는 바이브코딩 연합동아리",
+      "org": "바이빗(VIBIT)",
+      "url": "https://linkareer.com/activity/373932",
+      "posted_date": "2026-12-28",
+      "deadline": null,
+      "tags": [
+        "바이브코딩",
+        "AI",
+        "연합동아리",
+        "해커톤",
+        "대학생"
+      ],
+      "summary": "AI로 웹·앱·서비스를 만드는 대학생 연합동아리로, 프로젝트반(공모전·해커톤 팀 도전)·포트폴리오반·취미반으로 나눠 활동합니다. 서울에서 활동하며 전공이나 코딩 경험과 관계없이 상시 모집합니다."
+    },
+    {
+      "category": "contest",
+      "title": "RAM(램) AI 활용 데이터 분석·공모전 스터디 동아리 부원 모집",
+      "org": "RAM(램)",
+      "url": "https://linkareer.com/activity/373987",
+      "posted_date": "2026-12-28",
+      "deadline": null,
+      "tags": [
+        "데이터분석",
+        "Python",
+        "AI",
+        "공모전",
+        "스터디"
+      ],
+      "summary": "ChatGPT·Gemini·Cursor를 활용해 Python·Pandas 데이터 분석을 익히고, 6주 과정 끝에 팀별 공모전·해커톤 프로젝트를 진행하는 비영리 스터디입니다. 서울에서 격주로 오프라인 세션을 열고 상시 모집하며, 회비 없이 대관료만 실비로 나눕니다."
+    }
+  ]
+}
