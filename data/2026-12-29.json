@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30T00:09:01+09:00",
+  "items": [
+    {
+      "category": "competition",
+      "title": "[IT 동아리] FIRST SIGNAL : 디프만 19기 런칭데이",
+      "org": "디프만",
+      "url": "https://linkareer.com/activity/374306",
+      "posted_date": "2026-12-29",
+      "deadline": "2027-01-10",
+      "tags": [
+        "IT동아리",
+        "런칭데이",
+        "서비스 피드백",
+        "네트워킹",
+        "서울"
+      ],
+      "summary": "디자이너와 개발자가 함께 서비스를 만드는 IT 연합동아리 디프만이 12주 동안 준비한 19기 7개 팀의 프로덕트를 공개하는 행사로, 직접 써 보고 피드백과 투표를 남기며 만든 사람들과 이야기를 나눌 수 있습니다. 1/16(토) 14:00~16:20 서울시 노동자복지관 6층 대강당에서 열리며, 참가비는 6,000원(노쇼 방지)이고 1/10까지 신청받습니다."
+    },
+    {
+      "category": "contest",
+      "title": "[PROTOTYPE] AI 동아리 팀원 모집 — BUILDERS RECRUITMENT",
+      "org": "PROTOTYPE",
+      "url": "https://linkareer.com/activity/374224",
+      "posted_date": "2026-12-29",
+      "deadline": null,
+      "tags": [
+        "AI",
+        "웹서비스",
+        "MVP",
+        "연합동아리",
+        "대학생"
+      ],
+      "summary": "AI를 활용해 8주 동안 웹서비스를 기획·디자인·개발·배포하고 데모데이까지 진행하는 대학생 프로젝트 연합동아리로, 실제 접속 가능한 MVP를 만드는 것이 목표입니다. 기획(PLANNER)·디자인(DESIGNER)·AI 개발(BUILDER: 웹서비스 구현, DB 연동, 배포) 팀원을 대학생·휴학생 대상으로 상시 모집하며, 개발 경험은 필수가 아닙니다."
+    },
+    {
+      "category": "job",
+      "title": "AI기반 가상머신개발AX(신입)",
+      "org": "쿤텍",
+      "url": "https://jumpit.saramin.co.kr/position/55894375",
+      "posted_date": "2026-12-21",
+      "deadline": "2027-01-19",
+      "tags": [
+        "신입",
+        "AI/인공지능",
+        "FastAPI"
+      ],
+      "summary": "신입 · 경기 성남시 수정구 창업로54, 가동 609호 — 인공지능/머신러닝,빅데이터"
+    },
+    {
+      "category": "job",
+      "title": "대구 웹서비스 초기 핵심 멤버 풀스택 개발자",
+      "org": "문그룹",
+      "url": "https://www.rallit.com/positions/8403",
+      "posted_date": "2026-12-29",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 그 외 — 대구에 거주하시는 분을 우대합니다. 주식회사 문그룹은 인터넷 방송 및 크리에이터 산업을 기반으로 새로운 웹서비스와 온라인 플랫폼을 개발하는 IT 스타트업입니다."
+    },
+    {
+      "category": "job",
+      "title": "백엔드 개발자(Backend Engineer)",
+      "org": "올세일코퍼레이션(ALLSALECorp)",
+      "url": "https://www.rallit.com/positions/10012",
+      "posted_date": "2026-12-29",
+      "deadline": null,
+      "tags": [
+        "신입/경력"
+      ],
+      "summary": "신입/경력 · 강남 — 틱톡코리아 공식 파트너사로, 북미 TikTok Shop부터 남미·유럽·동남아까지 글로벌로 빠르게 확장하고 있습니다."
+    }
+  ]
+}
