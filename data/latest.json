@@ -1,126 +1,106 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-31T00:09:54+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01T00:07:45+09:00",
   "items": [
     {
-      "category": "contest",
-      "title": "AI 실전 프로젝트 연합 동아리 OUTPUT 팀원 모집",
-      "org": "OUTPUT",
-      "url": "https://linkareer.com/activity/374533",
-      "posted_date": "2026-12-30",
-      "deadline": null,
+      "category": "competition",
+      "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
+      "org": "키움증권",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&gp=1&ix=113148",
+      "posted_date": "2026-12-31",
+      "deadline": "2027-01-22",
       "tags": [
-        "AI",
-        "프로토타입",
-        "연합동아리",
+        "해커톤",
+        "AI 에이전트",
+        "REST API",
         "대학생",
-        "서울"
+        "트레이딩"
       ],
-      "summary": "생성형 AI로 대시보드·AI 콘텐츠·웹/앱 프로토타입·공모전 출품작 등 실제 결과물을 매달 만드는 대학생 연합 동아리로, 3개월 커리큘럼(AI 기본기 → 트랙별 심화 → 팀 프로젝트·데모데이)으로 운영됩니다. 전공·학년·경험 무관 20명을 상시 모집하며, 활동은 서울 신촌·강남 인근에서 진행됩니다."
+      "summary": "키움 REST API로 종목 선정부터 매매 판단·주문까지 스스로 수행하는 자동매매 AI 에이전트를 만드는 해커톤으로, 전국 대학(원) 재학·휴학생을 대상으로 본선 50명 내외를 뽑습니다. 1차 기획서 심사(2/1 발표) 후 2/13~14 본선, 2/26 발표·시상이며 1등 상금은 500만 원입니다."
     },
     {
-      "category": "job",
-      "title": "펌웨어 개발 신입 채용",
-      "org": "엠투아이코퍼레이션",
-      "url": "https://jumpit.saramin.co.kr/position/55689676",
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-03",
+      "category": "contest",
+      "title": "수도권 데이터 분석 연합동아리 SCOPE 2기 추가 모집",
+      "org": "스코프(SCOPE)",
+      "url": "https://linkareer.com/activity/374803",
+      "posted_date": "2026-12-31",
+      "deadline": "2027-01-10",
       "tags": [
-        "신입",
-        "C",
-        "C#",
-        "C++",
-        "Eclipse"
+        "데이터분석",
+        "Python",
+        "Pandas",
+        "연합동아리",
+        "대학생"
       ],
-      "summary": "신입 · 경기 안양시 동안구 시민대로327번길 11-35 엠엑스온빌딩 — 스마트팩토리 구축의 필수요소인 스마트HMI(Human Machine Interface)와 스마트SCADA(원격 감시제어 및 데이터 수집 시스템)를 다루는 회사의 펌웨어 개발 신입 포지션입니다."
+      "summary": "첫 3주간 Python·Pandas 기초를 익힌 뒤 3~4인 팀으로 질문을 정해 데이터 분석·시각화 프로젝트를 진행하고 최종 발표·포트폴리오 정리까지 하는 12주 과정(1월 중순 시작)입니다. 서울 대면 활동이 가능한 대학생·휴학생·졸업생(전공 무관) 6~8명을 모집하며 매주 일요일 저녁 정기 모임이 있습니다."
     },
     {
-      "category": "job",
-      "title": "프론트엔드 개발자 신입 채용",
-      "org": "코닉오토메이션",
-      "url": "https://jumpit.saramin.co.kr/position/55868032",
-      "posted_date": "2026-12-17",
-      "deadline": "2027-01-15",
-      "tags": [
-        "신입",
-        "BabylonJS",
-        "JavaScript",
-        "three.js",
-        "TypeScript"
-      ],
-      "summary": "신입 · 경기 화성시 동탄구 동탄산단9길 23-12, 8층 — 반도체·2차 전지 등 성장산업에 필수적인 제어SW & 스마트팩토리 솔루션 전문 기업입니다. 1994년 코닉시스템으로 설립되어 반도체·디스플레이 장비 제어용 소프트웨어를 국산화했습니다."
-    },
-    {
-      "category": "job",
-      "title": "Full Stack Engineer (신입~5년차)",
-      "org": "케이존",
-      "url": "https://www.rallit.com/positions/15747",
-      "posted_date": "2026-12-30",
+      "category": "contest",
+      "title": "AI·빅데이터 대학생 연합 동아리 DIVE(다이브) 2기 신입부원 모집",
+      "org": "DIVE",
+      "url": "https://linkareer.com/activity/374769",
+      "posted_date": "2026-12-31",
       "deadline": "2027-01-31",
       "tags": [
-        "BEGINNER/신입/경력"
+        "AI",
+        "빅데이터",
+        "데이터분석",
+        "연합동아리",
+        "대학생"
       ],
-      "summary": "BEGINNER/신입/경력 · 판교/분당 — 미국 셀러들이 팔리지 않은 재고와 반품 상품을 도매로 넘기면, 이 상품들이 여러 판매처를 거쳐 다시 시장에 풀립니다. 케이존은 이 과정의 상품·거래처 선정과 운송·재고 조율을 다루는 회사입니다."
+      "summary": "AI·빅데이터로 사회·산업 문제를 탐구하며 실제 데이터 분석과 공모전·해커톤 출전으로 실전 포트폴리오를 만드는 대학생 연합 데이터 분석 동아리입니다. 2027년 1월 1일~31일 AI·빅데이터에 관심 있는 대학생·휴학생 10명 내외를 모집하며(전공 무관·초보 환영), 활동은 서울에서 진행합니다."
     },
     {
-      "category": "job",
-      "title": "[스니핏] 백엔드 개발자",
-      "org": "위시스트",
-      "url": "https://www.rallit.com/positions/9548",
-      "posted_date": "2026-12-30",
-      "deadline": null,
+      "category": "contest",
+      "title": "금융빅데이터분석학회 FIND-A 14기 학회원 모집",
+      "org": "파인드알파(FIND-A)",
+      "url": "https://linkareer.com/activity/374734",
+      "posted_date": "2026-12-31",
+      "deadline": "2027-01-15",
       "tags": [
-        "BEGINNER/신입/경력"
+        "금융데이터",
+        "데이터분석",
+        "퀀트",
+        "학회",
+        "대학생"
       ],
-      "summary": "BEGINNER/신입/경력 · 서울 — 위시스트는 SNS 마케터를 위한 레퍼런스 탐색·수집·활용 서비스 스니핏(SNIPIT)을 만듭니다. 영상·텍스트·이미지를 아우르는 멀티모달 AI 기술로 광고 레퍼런스 검색, 브랜드 아카이브, 광고 분석, AI 에이전트 기능을 다룹니다."
+      "summary": "2020년 설립된 금융데이터분석학회로, 매주 토요일 금융 데이터 분석·투자 모델링 기초를 학습하고 학기마다 두 번 채권·파생상품·포트폴리오 이론·시스템 트레이딩 등을 주제로 스프린트 프로젝트를 수행합니다. 최소 1년(2027.01~2028.01) 활동하며 전공 제한은 없고, 서류 마감은 1월 15일입니다."
     },
     {
       "category": "job",
-      "title": "서버 개발자",
-      "org": "롯데카드",
-      "url": "https://www.rallit.com/positions/9138",
-      "posted_date": "2026-12-30",
-      "deadline": null,
+      "title": "AI Agent Engineer (Backend)",
+      "org": "인포유앤컴퍼니",
+      "url": "https://www.rallit.com/positions/15563",
+      "posted_date": "2026-12-29",
+      "deadline": "2027-02-28",
       "tags": [
-        "신입/경력"
+        "신입/경력/시니어"
       ],
-      "summary": "신입/경력 · 서울 — 롯데카드 채널계 서버 개발 조직은 고객이 롯데카드 서비스를 가장 먼저 접하는 디지털 채널(모바일 앱, PC/모바일 웹 등)을 개발·운영합니다."
+      "summary": "신입/경력/시니어 · 서울 — 인포유앤컴퍼니는 자체 AI 플랫폼 OneOI를 중심으로 생성형 AI, AI Agent, 온톨로지 및 데이터 플랫폼 사업을 전개하는 데이터·AI 전문기업입니다."
     },
     {
       "category": "job",
-      "title": "DevOps Engineer (데브옵스 엔지니어)",
-      "org": "뱅크샐러드",
-      "url": "https://www.rallit.com/positions/8877",
-      "posted_date": "2026-12-30",
+      "title": "백엔드 개발자 (Java/Spring)",
+      "org": "마크애니",
+      "url": "https://www.rallit.com/positions/15767",
+      "posted_date": "2026-12-31",
       "deadline": null,
       "tags": [
         "신입/경력/시니어"
       ],
-      "summary": "신입/경력/시니어 · 그 외 — 뱅크샐러드는 데이터 서비스로 고객의 삶을 이롭고 풍요롭게 하는 회사로, 사람들이 자신의 데이터로 삶을 더 낫게 만들 수 있도록 하는 것을 미션으로 합니다."
+      "summary": "신입/경력/시니어 · 서울 — \"Build a Safer World, Protect What Matters\"를 내건 마크애니의 Java/Spring 백엔드 개발자 포지션입니다. 기술로 일상을 더 안전하게 만들고 사회에 기여하는 변화를 지향합니다."
     },
     {
       "category": "job",
-      "title": "e-HR 시스템 (JaDE) 풀스택 개발자",
-      "org": "휴먼컨설팅그룹",
-      "url": "https://www.rallit.com/positions/9224",
-      "posted_date": "2026-12-30",
+      "title": "풀스텍 / 플랫폼 엔지니어",
+      "org": "미리비트",
+      "url": "https://www.rallit.com/positions/14719",
+      "posted_date": "2026-12-31",
       "deadline": null,
       "tags": [
         "신입/경력"
       ],
-      "summary": "신입/경력 · 그 외 — HCG JaDE 사업본부는 조직·인사·근태·급여·세무·연말정산·교육·평가 등 HR 업무 전반을 포괄하는 Total HR PACKAGE JaDE를 기반으로 중견·강소기업 e-HR 시스템을 다룹니다."
-    },
-    {
-      "category": "job",
-      "title": "Full Stack 풀스택 개발자",
-      "org": "컨워스",
-      "url": "https://www.rallit.com/positions/10281",
-      "posted_date": "2026-12-30",
-      "deadline": null,
-      "tags": [
-        "신입/경력"
-      ],
-      "summary": "신입/경력 · 서울 — 웹 서비스를 함께 만들어 갈 실무형 Full Stack 개발자를 모집합니다."
+      "summary": "신입/경력 · 판교/분당 — 미리비트는 빅데이터 처리 기술을 기반으로 다양한 데이터 솔루션을 제공하는 전문 기업입니다. Kubernetes 기반 대규모 데이터 플랫폼 환경에서 데이터 플랫폼 서비스를 설계·구축·운영할 엔지니어를 찾고 있습니다."
     }
   ]
 }
