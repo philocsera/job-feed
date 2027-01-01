@@ -1,106 +1,86 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2027-01-01T00:07:45+09:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T00:04:51+09:00",
   "items": [
     {
-      "category": "competition",
-      "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
-      "org": "키움증권",
-      "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&gp=1&ix=113148",
-      "posted_date": "2026-12-31",
-      "deadline": "2027-01-22",
+      "category": "contest",
+      "title": "[한국전파진흥협회] 현대오토에버 모빌리티 SW 스쿨",
+      "org": "한국전파진흥협회",
+      "url": "https://linkareer.com/activity/374945",
+      "posted_date": "2027-01-01",
+      "deadline": "2027-01-03",
       "tags": [
-        "해커톤",
-        "AI 에이전트",
-        "REST API",
+        "모빌리티SW",
+        "K-디지털트레이닝",
+        "국비교육",
         "대학생",
-        "트레이딩"
+        "현대오토에버"
       ],
-      "summary": "키움 REST API로 종목 선정부터 매매 판단·주문까지 스스로 수행하는 자동매매 AI 에이전트를 만드는 해커톤으로, 전국 대학(원) 재학·휴학생을 대상으로 본선 50명 내외를 뽑습니다. 1차 기획서 심사(2/1 발표) 후 2/13~14 본선, 2/26 발표·시상이며 1등 상금은 500만 원입니다."
+      "summary": "현대오토에버 및 관계사 취업 희망자를 위한 모빌리티 SW 교육 과정으로, 4년제 대학 재학생 또는 학사 이상 미취업자(전공 무관) 중 내일배움카드 보유·발급 가능하고 K-디지털트레이닝 수강 이력이 없는 사람이 대상입니다. 교육 기간 중 9~18시 전일 오프라인으로 진행되며 병역필·면제 조건이 있고, 접수는 1월 3일까지입니다."
     },
     {
-      "category": "contest",
-      "title": "수도권 데이터 분석 연합동아리 SCOPE 2기 추가 모집",
-      "org": "스코프(SCOPE)",
-      "url": "https://linkareer.com/activity/374803",
-      "posted_date": "2026-12-31",
-      "deadline": "2027-01-10",
-      "tags": [
-        "데이터분석",
-        "Python",
-        "Pandas",
-        "연합동아리",
-        "대학생"
-      ],
-      "summary": "첫 3주간 Python·Pandas 기초를 익힌 뒤 3~4인 팀으로 질문을 정해 데이터 분석·시각화 프로젝트를 진행하고 최종 발표·포트폴리오 정리까지 하는 12주 과정(1월 중순 시작)입니다. 서울 대면 활동이 가능한 대학생·휴학생·졸업생(전공 무관) 6~8명을 모집하며 매주 일요일 저녁 정기 모임이 있습니다."
-    },
-    {
-      "category": "contest",
-      "title": "AI·빅데이터 대학생 연합 동아리 DIVE(다이브) 2기 신입부원 모집",
-      "org": "DIVE",
-      "url": "https://linkareer.com/activity/374769",
-      "posted_date": "2026-12-31",
-      "deadline": "2027-01-31",
-      "tags": [
-        "AI",
-        "빅데이터",
-        "데이터분석",
-        "연합동아리",
-        "대학생"
-      ],
-      "summary": "AI·빅데이터로 사회·산업 문제를 탐구하며 실제 데이터 분석과 공모전·해커톤 출전으로 실전 포트폴리오를 만드는 대학생 연합 데이터 분석 동아리입니다. 2027년 1월 1일~31일 AI·빅데이터에 관심 있는 대학생·휴학생 10명 내외를 모집하며(전공 무관·초보 환영), 활동은 서울에서 진행합니다."
-    },
-    {
-      "category": "contest",
-      "title": "금융빅데이터분석학회 FIND-A 14기 학회원 모집",
-      "org": "파인드알파(FIND-A)",
-      "url": "https://linkareer.com/activity/374734",
-      "posted_date": "2026-12-31",
+      "category": "job",
+      "title": "개발자 신입 채용",
+      "org": "센스톤",
+      "url": "https://jumpit.saramin.co.kr/position/55865788",
+      "posted_date": "2026-12-17",
       "deadline": "2027-01-15",
       "tags": [
-        "금융데이터",
-        "데이터분석",
-        "퀀트",
-        "학회",
-        "대학생"
+        "신입",
+        "C++",
+        "Linux",
+        "VPN",
+        "RTOS"
       ],
-      "summary": "2020년 설립된 금융데이터분석학회로, 매주 토요일 금융 데이터 분석·투자 모델링 기초를 학습하고 학기마다 두 번 채권·파생상품·포트폴리오 이론·시스템 트레이딩 등을 주제로 스프린트 프로젝트를 수행합니다. 최소 1년(2027.01~2028.01) 활동하며 전공 제한은 없고, 서류 마감은 1월 15일입니다."
+      "summary": "신입 · 서울 동대문구 — 기술지원·DevOps/시스템 엔지니어·서버/백엔드 직무를 아우르는 개발자 신입 채용입니다."
     },
     {
       "category": "job",
-      "title": "AI Agent Engineer (Backend)",
-      "org": "인포유앤컴퍼니",
-      "url": "https://www.rallit.com/positions/15563",
-      "posted_date": "2026-12-29",
-      "deadline": "2027-02-28",
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 서울 — 인포유앤컴퍼니는 자체 AI 플랫폼 OneOI를 중심으로 생성형 AI, AI Agent, 온톨로지 및 데이터 플랫폼 사업을 전개하는 데이터·AI 전문기업입니다."
-    },
-    {
-      "category": "job",
-      "title": "백엔드 개발자 (Java/Spring)",
-      "org": "마크애니",
-      "url": "https://www.rallit.com/positions/15767",
-      "posted_date": "2026-12-31",
-      "deadline": null,
-      "tags": [
-        "신입/경력/시니어"
-      ],
-      "summary": "신입/경력/시니어 · 서울 — \"Build a Safer World, Protect What Matters\"를 내건 마크애니의 Java/Spring 백엔드 개발자 포지션입니다. 기술로 일상을 더 안전하게 만들고 사회에 기여하는 변화를 지향합니다."
-    },
-    {
-      "category": "job",
-      "title": "풀스텍 / 플랫폼 엔지니어",
-      "org": "미리비트",
-      "url": "https://www.rallit.com/positions/14719",
-      "posted_date": "2026-12-31",
-      "deadline": null,
+      "title": "[맘가이드] 백엔드 개발자",
+      "org": "인포그린",
+      "url": "https://www.rallit.com/positions/15107",
+      "posted_date": "2026-12-23",
+      "deadline": "2027-01-27",
       "tags": [
         "신입/경력"
       ],
-      "summary": "신입/경력 · 판교/분당 — 미리비트는 빅데이터 처리 기술을 기반으로 다양한 데이터 솔루션을 제공하는 전문 기업입니다. Kubernetes 기반 대규모 데이터 플랫폼 환경에서 데이터 플랫폼 서비스를 설계·구축·운영할 엔지니어를 찾고 있습니다."
+      "summary": "신입/경력 · 강남 — ㈜인포그린은 육아 성분 분석 앱 맘가이드(https://momguide.co.kr/)를 운영하며, 임신·출산·육아에서 당면하는 문제 해결을 지향합니다."
+    },
+    {
+      "category": "job",
+      "title": "[전문연구요원] 백엔드 개발자",
+      "org": "버즈빌(buzzvil)",
+      "url": "https://www.rallit.com/positions/9827",
+      "posted_date": "2027-01-01",
+      "deadline": null,
+      "tags": [
+        "BEGINNER/신입"
+      ],
+      "summary": "BEGINNER/신입 · 강남 — '광고 노출 이후의 경험을 설계하는 인터랙션 AI 에이전트' 버즈빌의 전문연구요원 백엔드 개발자 포지션입니다. 14년간 쌓은 행동 데이터를 기반으로 합니다."
+    },
+    {
+      "category": "job",
+      "title": "백엔드/서버 개발자",
+      "org": "이글로벌시스템",
+      "url": "https://www.rallit.com/positions/10648",
+      "posted_date": "2027-01-01",
+      "deadline": null,
+      "tags": [
+        "신입"
+      ],
+      "summary": "신입 · 강남 — DBMS·FILE·CCTV Stream 등을 대상으로 하는 암호화 제품(API 형태 지원)을 개발·공급하는 회사로, 금융·통신·제조·공공 등 700여 고객사에서 사용하고 있습니다."
+    },
+    {
+      "category": "job",
+      "title": "풀스택 AI Engineer (LLM Application)",
+      "org": "클레이디스코리아",
+      "url": "https://www.rallit.com/positions/10602",
+      "posted_date": "2027-01-01",
+      "deadline": null,
+      "tags": [
+        "신입/경력/시니어"
+      ],
+      "summary": "신입/경력/시니어 · 강남 — SF Bay Area 기반 GenAI 스타트업 Claythis가 3D 컨텐츠 제작 도구를 만들며, 3D 캐릭터부터 인터랙티브 컴패니언까지의 제작을 프롬프트 입력만큼 쉽게 만드는 것이 미션입니다."
     }
   ]
 }
